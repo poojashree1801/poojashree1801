@@ -1,14 +1,14 @@
 <!-- 🌸 POOJA SHREE | GITHUB PROFILE README 🌸 -->
 
+<!-- ================= PINK HEADER ================= -->
+
 <div align="center">
 
-<!-- RESPONSIVE PINK BANNER -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=200&section=header&text=Welcome%20to%20my%20GitHub&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=200&section=header&text=Welcome%20to%20my%20GitHub&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=200&section=header&text=Welcome%20to%20my%20GitHub&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Pink GitHub Banner"/>
-</picture>
+<img
+  width="100%"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=200&section=header&text=Welcome%20to%20my%20GitHub&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"
+  alt="Pink GitHub Banner"
+/>
 
 # Hey there, I'm P. Pooja Shree 👋
 
@@ -29,6 +29,8 @@
 </div>
 
 ---
+
+<!-- ================= ABOUT ME ================= -->
 
 ## 🌷 About Me
 
@@ -53,13 +55,15 @@
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://github.com/poojashree1801/poojashree1801/blob/main/assets/profile.png" width="220" alt="Profile Image"/>
+<img src="https://github.com/poojashree1801.png" width="200" alt="Pooja Shree Profile Picture"/>
 
 </td>
 </tr>
 </table>
 
 ---
+
+<!-- ================= TECH STACK ================= -->
 
 ## 💻 Tech Stack & Tools
 
@@ -85,31 +89,45 @@
 
 ---
 
+<!-- ================= FEATURED PROJECTS ================= -->
+
 ## 🚀 Featured Projects
 
 <div align="center">
 
-**Projects are currently under development. Stay tuned!** 🌸
+**Exploring, developing and building projects in Cybersecurity and Software Development.**
+
+🌸 More project updates coming soon!
 
 </div>
 
 ---
+
+<!-- ================= GITHUB STATISTICS ================= -->
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=poojashree1801&show_icons=true&theme=omni&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=1A1B27" alt="GitHub Stats"/>
+<img width="49%"
+src="https://github-readme-stats.vercel.app/api?username=poojashree1801&show_icons=true&theme=omni&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=1A1B27"
+alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=poojashree1801&layout=compact&theme=omni&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=1A1B27" alt="Top Languages"/>
+<img width="49%"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=poojashree1801&layout=donut&theme=omni&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=1A1B27"
+alt="Most Used Languages"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=poojashree1801&theme=omni&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0" alt="GitHub Streak"/>
+<img width="75%"
+src="https://streak-stats.demolab.com?user=poojashree1801&theme=omni&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0"
+alt="GitHub Streak"/>
 
 </div>
 
 ---
+
+<!-- ================= CONTRIBUTION ACTIVITY ================= -->
 
 ## 📈 Contribution Activity
 
@@ -118,12 +136,14 @@
 <img
   width="100%"
   src="https://ghchart.rshah.org/EF93C4/poojashree1801"
-  alt="GitHub Contribution Chart"
+  alt="GitHub Contribution Activity"
 />
 
 </div>
 
 ---
+
+<!-- ================= CONTRIBUTION SNAKE ================= -->
 
 ## 🐍 Contribution Snake
 
@@ -134,10 +154,12 @@
     media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/poojashree1801/poojashree1801/output/github-contribution-grid-snake-dark.svg"
   />
+
   <source
     media="(prefers-color-scheme: light)"
     srcset="https://raw.githubusercontent.com/poojashree1801/poojashree1801/output/github-contribution-grid-snake.svg"
   />
+
   <img
     src="https://raw.githubusercontent.com/poojashree1801/poojashree1801/output/github-contribution-grid-snake.svg"
     alt="Contribution Snake Animation"
@@ -148,6 +170,8 @@
 </div>
 
 ---
+
+<!-- ================= CONNECT WITH ME ================= -->
 
 ## 🤝 Let's Connect!
 
@@ -173,6 +197,8 @@ I'm always excited to connect with people, exchange ideas, and explore new oppor
 
 ---
 
+<!-- ================= A LITTLE REMINDER ================= -->
+
 ## ✨ A Little Reminder
 
 <div align="center">
@@ -184,16 +210,22 @@ I'm always excited to connect with people, exchange ideas, and explore new oppor
 <br/>
 
 <img src="https://img.shields.io/badge/Status-Always%20Learning-EF93C4?style=flat-square" alt="Always Learning"/>
+
 <img src="https://img.shields.io/badge/Mindset-Growth-F8BBD0?style=flat-square" alt="Growth Mindset"/>
+
 <img src="https://img.shields.io/badge/Focus-Cybersecurity-FF69B4?style=flat-square" alt="Cybersecurity"/>
 
 </div>
 
-<!-- PINK WAVING FOOTER -->
+<!-- ================= PINK FOOTER ================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer&animation=fadeIn" alt="Pink Footer"/>
+<img
+  width="100%"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer&animation=fadeIn"
+  alt="Pink Waving Footer"
+/>
 
 **Thanks for visiting my profile! Have a wonderful day! 🌸**
 
