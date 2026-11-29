@@ -1,113 +1,223 @@
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=180&section=header&text=Welcome%20to%20My%20GitHub&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>Hey there, I'm P. Pooja Shree 👋
+<!-- ==================== HEADER ==================== -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=EF93C4&center=true&vCenter=true&width=600&lines=Aspiring+SOC+Analyst+%F0%9F%94%90;Cybersecurity+Enthusiast+%F0%9F%92%BB;Python+Developer+%F0%9F%90%8D;Exploring+Network+Security+%F0%9F%9B%A1%EF%B8%8F;Always+Learning+Something+New+%E2%9C%A8" alt="Typing SVG"/><br /><a href="https://github.com/poojashree1801">
-<img src="https://img.shields.io/github/followers/poojashree1801?style=for-the-badge&color=EF93C4&labelColor=1A1B27&label=Followers"/>
-</a><img src="https://komarev.com/ghpvc/?username=poojashree1801&style=for-the-badge&color=FF69B4&label=PROFILE+VIEWS"/></div>---
+<div align="center">
 
-🌷 About Me
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=200&section=header&text=P.%20Pooja%20Shree&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
 
-<table>
-<tr>
-<td width="65%" valign="middle">Hello! I'm Pooja Shree, a passionate Computer Science and Engineering student specializing in Cyber Security.
+<h1>Hey there, I'm P. Pooja Shree 👋</h1>
 
-- 🎓 Third-year CSE (Cyber Security) student.
-- 🏫 Mohamed Sathak A J College of Engineering, Chennai.
-- 🔐 Aspiring SOC Analyst.
-- 💻 Interested in Cybersecurity and Networking.
-- 🐍 Learning Python Programming.
-- 🌐 Exploring Web Technologies.
-- 🐧 Working with Linux and Kali Linux.
-- 🛡️ Interested in Network Security and Ethical Hacking.
-- 🌱 Always learning and improving my technical skills.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=600&lines=Aspiring+SOC+Analyst;Cybersecurity+Enthusiast;Python+Developer;Network+Security+Learner;Always+Learning+Something+New!" />
 
-My Goal: To build a career in cybersecurity and contribute to making the digital world safer.
+<br/>
 
-</td>
-<td width="35%" align="center"><img src="https://github.com/poojashree1801/poojashree1801/blob/main/assets/profile.png" width="190" alt="Profile Image"/></td>
-</tr>
-</table>---
+<img src="https://img.shields.io/badge/Focus-Cybersecurity-EF93C4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Role-Student-F8BBD0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Goal-SOC%20Analyst-FF69B4?style=for-the-badge"/>
 
-💻 My Tech Stack
+<br/><br/>
 
-<div align="center">Programming Languages
+<a href="https://github.com/poojashree1801">
+<img src="https://komarev.com/ghpvc/?username=poojashree1801&label=Profile%20Views&color=EF93C4&style=flat" />
+</a>
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js&theme=light" alt="Programming Languages"/>Frameworks & Databases
+<a href="https://github.com/poojashree1801?tab=followers">
+<img src="https://img.shields.io/github/followers/poojashree1801?label=Followers&style=flat&color=F8BBD0" />
+</a>
 
-<img src="https://skillicons.dev/icons?i=flask,sqlite,mysql" alt="Frameworks and Databases"/>Cybersecurity & Operating Systems
+</div>
 
-<img src="https://skillicons.dev/icons?i=linux,kali,bash" alt="Cybersecurity Tools"/>Development Tools
+---
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Development Tools"/></div>---
+<!-- ==================== ABOUT ME ==================== -->
 
-📊 GitHub Statistics
+## 🌸 About Me
 
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=poojashree1801&show_icons=true&theme=omni&hide_border=true&title_color=EF93C4&icon_color=FF69B4&bg_color=1A1B27" alt="GitHub Stats"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=poojashree1801&layout=compact&theme=omni&hide_border=true&title_color=EF93C4&bg_color=1A1B27" alt="Top Languages"/><br /><br />
+Hello! I'm **P. Pooja Shree**, a passionate Cyber Security student interested in protecting digital systems and exploring the world of cybersecurity.
 
-<img width="75%" src="https://streak-stats.demolab.com?user=poojashree1801&theme=omni&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0" alt="GitHub Streak"/></div>---
+- 🎓 3rd Year Computer Science and Engineering student.
+- 🔐 Specialization in Cyber Security.
+- 💻 Interested in Ethical Hacking and Network Security.
+- 🐍 Learning Python and Web Technologies.
+- 🐧 Exploring Linux and Kali Linux.
+- 🎯 Aspiring SOC Analyst.
+- 🌱 Always interested in learning new technologies.
 
-📈 Contribution Activity
+---
 
-<div align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=poojashree1801&bg_color=1A1B27&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true" alt="GitHub Activity Graph"/></div>---
+<!-- ==================== EDUCATION ==================== -->
 
-🐍 Contribution Snake
+## 🎓 Education
 
-<div align="center"><img src="https://raw.githubusercontent.com/poojashree1801/poojashree1801/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation"/></div><!--
-GitHub Action Setup:
+| Qualification | Institution |
+|---|---|
+| B.E. Computer Science and Engineering (Cyber Security) | Mohamed Sathak A J College of Engineering, Chennai |
+| Higher Secondary (12th) | Mohamed Sathak Matric Hr. Sec. School |
+| SSLC (10th) | Mohamed Sathak Matric Hr. Sec. School |
 
-Create .github/workflows/snake.yml
+**Current CGPA:** 8.8
 
-name: Generate Contribution Snake
+---
 
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
+<!-- ==================== TECHNICAL SKILLS ==================== -->
 
-permissions:
-  contents: write
+## 💻 Technical Skills
 
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: poojashree1801
-          outputs: |
-            dist/github-contribution-grid-snake.svg
+<div align="center">
 
-      - name: Deploy Snake
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
--->---
+### Programming Languages
 
-🤝 Connect With Me
+<img src="https://skillicons.dev/icons?i=python" />
 
-<div align="center"><a href="https://www.linkedin.com/in/pooja-shree-p-4a6390337">
+### Web Technologies & Frameworks
+
+<img src="https://skillicons.dev/icons?i=html,css,js,flask" />
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=sqlite,mysql" />
+
+### Cybersecurity & Tools
+
+<img src="https://skillicons.dev/icons?i=linux,bash,git,github,vscode" />
+
+</div>
+
+### Areas of Interest
+
+- Networking Fundamentals
+- Network Security
+- Cryptography Basics
+- Ethical Hacking
+- Linux Administration
+- Cybersecurity Fundamentals
+
+---
+
+<!-- ==================== LANGUAGES ==================== -->
+
+## 🌍 Languages
+
+- English
+- Tamil
+- Hindi
+- German (Beginner)
+
+---
+
+<!-- ==================== CURRENTLY LEARNING ==================== -->
+
+## 📚 Currently Learning
+
+- Python Programming
+- Network Security
+- Linux and Kali Linux
+- Ethical Hacking
+- Security Operations Center (SOC) Fundamentals
+
+---
+
+<!-- ==================== GITHUB STATS ==================== -->
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=poojashree1801&show_icons=true&hide_border=true&bg_color=1A1B27&title_color=EF93C4&text_color=F8BBD0&icon_color=FF69B4" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=poojashree1801&layout=compact&hide_border=true&bg_color=1A1B27&title_color=EF93C4&text_color=F8BBD0" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=poojashree1801&theme=transparent&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=F8BBD0&dates=F8BBD0&currStreakNum=EF93C4&sideNums=EF93C4" />
+
+</div>
+
+---
+
+<!-- ==================== CONTRIBUTION ACTIVITY ==================== -->
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img
+width="100%"
+src="https://github-readme-activity-graph.vercel.app/graph?username=poojashree1801&bg_color=1A1B27&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true"
+alt="GitHub Activity Graph"
+/>
+
+</div>
+
+---
+
+<!-- ==================== CONTRIBUTION SNAKE ==================== -->
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/poojashree1801/poojashree1801/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/poojashree1801/poojashree1801/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    alt="Contribution Snake Animation"
+    src="https://raw.githubusercontent.com/poojashree1801/poojashree1801/output/github-contribution-grid-snake.svg"
+    width="100%"
+  />
+</picture>
+
+</div>
+
+---
+
+<!-- ==================== CONNECT WITH ME ==================== -->
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/pooja-shree-p-4a6390337">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a><a href="mailto:[YOUR_EMAIL]">
+</a>
+
+<a href="mailto:poojashree181985@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a><a href="https://www.instagram.com/[YOUR_INSTAGRAM_USERNAME]/">
-<img src="https://img.shields.io/badge/Instagram-Follow-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a><a href="https://x.com/[YOUR_X_USERNAME]">
-<img src="https://img.shields.io/badge/X-Follow-EF93C4?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-</a></div>---
+</a>
 
-✨ My Philosophy
+<a href="https://github.com/poojashree1801">
+<img src="https://img.shields.io/badge/GitHub-Follow-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-<div align="center">"Learn continuously, explore fearlessly, and build securely." 🌸
+</div>
 
-Keep Learning | Keep Exploring | Keep Securing
+---
 
-<br /><img src="https://img.shields.io/badge/Focus-Cybersecurity-EF93C4?style=flat-square"/>
+<!-- ==================== MY PHILOSOPHY ==================== -->
+
+## ✨ My Philosophy
+
+<div align="center">
+
+### "Learn continuously, explore fearlessly, and build securely." 🌸
+
+**Keep Learning | Keep Exploring | Keep Securing**
+
+<br/>
+
+<img src="https://img.shields.io/badge/Focus-Cybersecurity-EF93C4?style=flat-square"/>
 <img src="https://img.shields.io/badge/Mindset-Growth-F8BBD0?style=flat-square"/>
-<img src="https://img.shields.io/badge/Goal-SOC%20Analyst-FF69B4?style=flat-square"/><br /><br />
+<img src="https://img.shields.io/badge/Goal-SOC%20Analyst-FF69B4?style=flat-square"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer" alt="Pink Footer"/>Thanks for visiting my profile! Have a wonderful day! 💗
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer" />
+
+**Thanks for visiting my profile! Have a wonderful day! 💗**
 
 </div>
