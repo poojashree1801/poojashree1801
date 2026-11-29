@@ -1,4 +1,4 @@
-<!-- ==================== HEADER ==================== -->
+<!-- ================= HEADER ================= -->
 
 <div align="center">
 
@@ -10,61 +10,66 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Focus-Cybersecurity-EF93C4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Role-Student-F8BBD0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Goal-SOC%20Analyst-FF69B4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Aspiring-SOC%20Analyst-EF93C4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Field-Cybersecurity-F8BBD0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Mindset-Continuous%20Learning-FF69B4?style=for-the-badge"/>
 
 <br/><br/>
 
-<a href="https://github.com/poojashree1801">
 <img src="https://komarev.com/ghpvc/?username=poojashree1801&label=Profile%20Views&color=EF93C4&style=flat" />
-</a>
-
-<a href="https://github.com/poojashree1801?tab=followers">
 <img src="https://img.shields.io/github/followers/poojashree1801?label=Followers&style=flat&color=F8BBD0" />
-</a>
 
 </div>
 
 ---
 
-<!-- ==================== ABOUT ME ==================== -->
+<!-- ================= ABOUT ME ================= -->
 
 ## 🌸 About Me
 
-Hello! I'm **P. Pooja Shree**, a passionate Cyber Security student interested in protecting digital systems and exploring the world of cybersecurity.
+<table>
+<tr>
+<td width="65%" valign="center">
 
-- 🎓 3rd Year Computer Science and Engineering student.
-- 🔐 Specialization in Cyber Security.
+Hi! I'm **P. Pooja Shree**, a passionate Cyber Security student who loves exploring technology, understanding digital security, and learning new skills.
+
+- 🎓 Third-year CSE student specializing in Cyber Security.
+- 🔐 Aspiring SOC Analyst.
 - 💻 Interested in Ethical Hacking and Network Security.
 - 🐍 Learning Python and Web Technologies.
 - 🐧 Exploring Linux and Kali Linux.
-- 🎯 Aspiring SOC Analyst.
-- 🌱 Always interested in learning new technologies.
+- 🌱 Always curious to learn and improve my technical skills.
+
+</td>
+<td width="35%" align="center" valign="center">
+
+<img src="https://github.com/poojashree1801/poojashree1801/blob/main/assets/profile.png" width="180" alt="Pooja Shree Profile Picture"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
-<!-- ==================== EDUCATION ==================== -->
+<!-- ================= EDUCATION ================= -->
 
 ## 🎓 Education
 
-| Qualification | Institution |
-|---|---|
-| B.E. Computer Science and Engineering (Cyber Security) | Mohamed Sathak A J College of Engineering, Chennai |
-| Higher Secondary (12th) | Mohamed Sathak Matric Hr. Sec. School |
-| SSLC (10th) | Mohamed Sathak Matric Hr. Sec. School |
-
-**Current CGPA:** 8.8
+| Qualification | Institution | Score |
+|---|---|---|
+| B.E. Computer Science and Engineering (Cyber Security) | Mohamed Sathak A J College of Engineering, Chennai | CGPA: 8.8 |
+| Higher Secondary (12th) | Mohamed Sathak Matric Hr. Sec. School | 65% |
+| SSLC (10th) | Mohamed Sathak Matric Hr. Sec. School | 61% |
 
 ---
 
-<!-- ==================== TECHNICAL SKILLS ==================== -->
+<!-- ================= TECHNICAL SKILLS ================= -->
 
-## 💻 Technical Skills
+## 💻 My Technical Skills
 
 <div align="center">
 
-### Programming Languages
+### Programming Language
 
 <img src="https://skillicons.dev/icons?i=python" />
 
@@ -76,24 +81,23 @@ Hello! I'm **P. Pooja Shree**, a passionate Cyber Security student interested in
 
 <img src="https://skillicons.dev/icons?i=sqlite,mysql" />
 
-### Cybersecurity & Tools
+### Operating Systems & Tools
 
 <img src="https://skillicons.dev/icons?i=linux,bash,git,github,vscode" />
 
 </div>
 
-### Areas of Interest
+### Cybersecurity Knowledge
 
 - Networking Fundamentals
 - Network Security
 - Cryptography Basics
-- Ethical Hacking
-- Linux Administration
-- Cybersecurity Fundamentals
+- Ethical Hacking Fundamentals
+- Linux and Kali Linux
 
 ---
 
-<!-- ==================== LANGUAGES ==================== -->
+<!-- ================= LANGUAGES ================= -->
 
 ## 🌍 Languages
 
@@ -104,7 +108,7 @@ Hello! I'm **P. Pooja Shree**, a passionate Cyber Security student interested in
 
 ---
 
-<!-- ==================== CURRENTLY LEARNING ==================== -->
+<!-- ================= CURRENTLY LEARNING ================= -->
 
 ## 📚 Currently Learning
 
@@ -116,7 +120,7 @@ Hello! I'm **P. Pooja Shree**, a passionate Cyber Security student interested in
 
 ---
 
-<!-- ==================== GITHUB STATS ==================== -->
+<!-- ================= GITHUB STATS ================= -->
 
 ## 📊 GitHub Statistics
 
@@ -134,7 +138,7 @@ Hello! I'm **P. Pooja Shree**, a passionate Cyber Security student interested in
 
 ---
 
-<!-- ==================== CONTRIBUTION ACTIVITY ==================== -->
+<!-- ================= CONTRIBUTION ACTIVITY ================= -->
 
 ## 📈 Contribution Activity
 
@@ -142,15 +146,15 @@ Hello! I'm **P. Pooja Shree**, a passionate Cyber Security student interested in
 
 <img
 width="100%"
-src="https://github-readme-activity-graph.vercel.app/graph?username=poojashree1801&bg_color=1A1B27&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true"
-alt="GitHub Activity Graph"
+src="https://ghchart.rshah.org/EF93C4/poojashree1801"
+alt="Pooja Shree GitHub Contribution Chart"
 />
 
 </div>
 
 ---
 
-<!-- ==================== CONTRIBUTION SNAKE ==================== -->
+<!-- ================= CONTRIBUTION SNAKE ================= -->
 
 ## 🐍 Contribution Snake
 
@@ -176,7 +180,7 @@ alt="GitHub Activity Graph"
 
 ---
 
-<!-- ==================== CONNECT WITH ME ==================== -->
+<!-- ================= CONNECT WITH ME ================= -->
 
 ## 🤝 Connect With Me
 
@@ -198,7 +202,7 @@ alt="GitHub Activity Graph"
 
 ---
 
-<!-- ==================== MY PHILOSOPHY ==================== -->
+<!-- ================= MY PHILOSOPHY ================= -->
 
 ## ✨ My Philosophy
 
